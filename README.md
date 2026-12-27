@@ -1,18 +1,3 @@
-# HONEY, tumhari GitHub profile README ready hai
-
-Bas 4 step:
-1. GitHub par new repo banao, naam exactly ye rakho: `honeysharma2008`
-2. Repo **Public** rakho, **Add a README file** tick karo
-3. README kholo, pencil (edit) dabao, purana sab delete karke neeche wala code paste kar do
-4. **Commit changes** dabao — profile par design dikhne lagega
-
-Screenshot bhej dena, main check kar dunga sahi laga ya nahi.
-
----
-
-## Copy-paste code
-
-```markdown
 # Hi, I'm Honey Sharma 👋
 
 🎓 B.Tech CSE student at MMDU, Ambala
@@ -58,4 +43,3 @@ Screenshot bhej dena, main check kar dunga sahi laga ya nahi.
 - Learning Generative AI tools
 
 ⭐ Thanks for visiting my profile!
-```
